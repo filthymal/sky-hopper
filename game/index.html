@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>SKY HOPPER — bounce to the stratosphere</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #0b1026; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; font-family: "Segoe UI", system-ui, sans-serif; }
+  #wrap { position: relative; width: min(100vw, 177.78vh); }
+  canvas { display: block; width: 100%; height: auto; background: #87c5eb; border: 2px solid #2c3e70; border-radius: 6px; box-shadow: 0 0 70px rgba(120, 180, 255, 0.25); touch-action: none; }
+  #hint { color: #5a6c96; text-align: center; font-size: 13px; margin-top: 8px; letter-spacing: 0.1em; }
+  @media (max-width: 700px) { #hint { display: none; } }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">STEER — ARROWS / A,D / MOUSE / TOUCH &nbsp;·&nbsp; P — PAUSE &nbsp;·&nbsp; M — SOUND</div>
+</div>
+<script src="src/audio.js"></script>
+<script src="src/input.js"></script>
+<script src="src/world.js"></script>
+<script src="src/player.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
